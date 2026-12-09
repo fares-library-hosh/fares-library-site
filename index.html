@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة فارس</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#122036;--navy2:#1b2f4d;--gold:#e8b23a;--cream:#faf6ee;--ink:#1c2431;--muted:#6b7684}
+body{font-family:'Cairo','Noto Kufi Arabic',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;padding-bottom:78px}
+.wrap{max-width:520px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(18,32,54,.08)}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:26px 22px 22px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -40px -60px auto;width:220px;height:220px;border-radius:50%;background:rgba(232,178,58,.10)}
+.brand{font-size:13px;color:var(--gold);letter-spacing:.5px;margin-bottom:10px}
+.hero h1{font-size:30px;font-weight:800;line-height:1.35}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{font-size:14px;color:#cfd8e6;margin-top:10px;max-width:330px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#20180a;font-weight:800;font-size:15px;padding:12px 22px;border-radius:40px;text-decoration:none;margin-top:18px;box-shadow:0 8px 20px rgba(232,178,58,.28)}
+.contactbar{display:flex;gap:10px;padding:14px 18px;background:var(--navy2)}
+.contactbar a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14px;padding:11px 8px;border-radius:10px;border:1px solid rgba(255,255,255,.18);color:#fff}
+.contactbar a.wa{background:#25d366;border-color:#25d366;color:#08301a;flex:0 0 96px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:16px 18px 6px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid #e2ddd1;background:#fff;color:var(--ink);font-family:inherit;font-size:13.5px;font-weight:600;padding:8px 16px;border-radius:30px;cursor:pointer;transition:.18s}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.note{margin:12px 18px;background:#fdf6e6;border:1px solid #f0e2bd;border-radius:12px;padding:12px 14px;font-size:13px;color:#5c4a1e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 18px 26px}
+.card{background:#fff;border:1px solid #ece7db;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:40px;background:linear-gradient(145deg,#eef2f7,#dbe3ee);color:#8fa0b6}
+.card:nth-child(2) .thumb{background:linear-gradient(145deg,#fdf1dc,#f6e2bd)}
+.card:nth-child(3) .thumb{background:linear-gradient(145deg,#e9f5ec,#d3ead9)}
+.card:nth-child(4) .thumb{background:linear-gradient(145deg,#f3ecfa,#e2d7f0)}
+.card:nth-child(5) .thumb{background:linear-gradient(145deg,#fdeceb,#f6d9d6)}
+.card:nth-child(6) .thumb{background:linear-gradient(145deg,#e8f1fa,#d3e2f3)}
+.card .body{padding:10px 12px 12px}
+.card h3{font-size:14.5px;font-weight:700}
+.card .price{font-size:13px;color:var(--gold);font-weight:800;margin-top:2px}
+.card .desc{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.5}
+.card .order{margin-top:9px;display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;font-size:12.5px;font-weight:700;padding:8px;border-radius:9px}
+footer{padding:22px 18px 28px;text-align:center;color:var(--muted);font-size:12.5px;border-top:1px solid #eee}
+footer b{color:var(--ink)}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e6e1d5;padding:10px 14px;display:flex;gap:10px;max-width:520px;margin:0 auto}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:14px;padding:12px;border-radius:11px}
+.sticky a.wa{background:#25d366;color:#08301a}
+.sticky a.call{background:var(--navy);color:#fff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div class="brand">مكتبة فارس — ثقة وجودة وتميز</div>
+    <h1>كل اللي الطالب محتاجه<br><em>في مكان واحد</em></h1>
+    <p>أدوات مدرسية وكتب ومذكرات وطباعة وتغليف — من غير ما تلف على أكتر من محل.</p>
+    <a class="cta" id="heroWa" href="#">اطلب على واتساب ↓</a>
+  </div>
+
+  <div class="contactbar">
+    <a class="wa" id="callWa" href="#">واتساب</a>
+    <a id="callTel" href="tel:">اتصل بينا <span dir="ltr" id="telNum">01000000000</span></a>
+  </div>
+
+  <div class="filters" id="filters"></div>
+
+  <div class="note">
+    التوصيل داخل حوش عيسى والمناطق القريبة. اطلب على واتساب وهنأكدلك السعر والميعاد.
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <b>مكتبة فارس</b><br>حوش عيسى — محافظة البحيرة<br><span id="hours">مفتوح كل يوم من ٩ صباحًا لـ ١٠ مساءً</span>
+  </footer>
+</div>
+
+<div class="sticky">
+  <a class="wa" id="stickyWa" href="#">واتساب</a>
+  <a class="call" id="stickyTel" href="tel:">اتصال</a>
+</div>
+
+<script>
+var CATS=[{id:"tools",name:"أدوات مدرسية"},{id:"books",name:"كتب ومذكرات"},{id:"print",name:"طباعة وتصوير"},{id:"wrap",name:"تغليف"},{id:"teachers",name:"مذكرات المدرسين"}];
+var ICON='<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="4" height="15" rx="1"/><rect x="9" y="3" width="4" height="17" rx="1"/><rect x="14" y="6" width="4" height="14" rx="1"/></svg>';
+var PHONE="201000000000";
+function esc(t){var d=document.createElement("div");d.textContent=t==null?"":String(t);return d.innerHTML;}
+function wa(text){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(text);}
+function setContact(){
+  var m="السلام عليكم، عايز أستفسر عن طلب من مكتبة فارس";
+  ["heroWa","callWa","stickyWa"].forEach(function(id){document.getElementById(id).href=wa(m);});
+  ["callTel","stickyTel"].forEach(function(id){document.getElementById(id).href="tel:+"+PHONE;});
+  document.getElementById("telNum").textContent="0"+PHONE.replace(/^20/,"");
+}
+function render(items,cur){
+  var f=document.getElementById("filters");
+  f.innerHTML='<button class="chip'+(cur==="all"?" on":"")+'" data-cat="all">الكل</button>'+CATS.map(function(c){return '<button class="chip'+(cur===c.id?" on":"")+'" data-cat="'+c.id+'">'+c.name+'</button>';}).join("");
+  var list=items.filter(function(p){return p.available!==false&&(cur==="all"||p.category===cur);});
+  document.getElementById("grid").innerHTML=list.map(function(p,i){
+    var thumb=p.image?'<div class="thumb" style="background:#eef2f7"><img src="'+esc(p.image)+'" alt="'+esc(p.name)+'" style="width:100%;height:100%;object-fit:cover"></div>':'<div class="thumb">'+ICON+'</div>';
+    return '<div class="card">'+thumb+'<div class="body"><h3>'+esc(p.name)+'</h3><div class="price">'+esc(p.price)+'</div><div class="desc">'+esc(p.description)+'</div><a class="order" href="'+wa("السلام عليكم، عايز أطلب: "+p.name+" من مكتبة فارس")+'">اطلب</a></div></div>';
+  }).join("")||'<p style="grid-column:1/-1;text-align:center;color:#6b7684">لا توجد منتجات في هذا القسم حاليًا</p>';
+}
+fetch("products.json?v="+Date.now()).then(function(r){return r.json();}).then(function(d){
+  if(d.phone)PHONE=String(d.phone).replace(/\D/g,"");
+  if(d.hours)document.getElementById("hours").textContent=d.hours;
+  setContact();
+  var items=d.products||[],cur="all";
+  render(items,cur);
+  document.getElementById("filters").addEventListener("click",function(e){
+    var b=e.target.closest(".chip");if(!b)return;cur=b.dataset.cat;render(items,cur);
+  });
+});
+setContact();
+</script>
+</body>
+</html>
