@@ -1,0 +1,54 @@
+{
+  "phone": "201000000000",
+  "hours": "مفتوح كل يوم من ٩ صباحًا لـ ١٠ مساءً",
+  "products": [
+    {
+      "name": "شنطة مدرسية",
+      "category": "tools",
+      "price": "من ٢٥٠ ج",
+      "description": "مقاسات مختلفة وخامة تتحمل",
+      "image": "",
+      "available": true
+    },
+    {
+      "name": "كشاكيل وأقلام",
+      "category": "tools",
+      "price": "من ١٠ ج",
+      "description": "كل مستلزمات المدرسة اليومية",
+      "image": "",
+      "available": true
+    },
+    {
+      "name": "كتب ومذكرات الترم",
+      "category": "books",
+      "price": "حسب الصف",
+      "description": "كتب خارجية ومذكرات لكل المراحل",
+      "image": "",
+      "available": true
+    },
+    {
+      "name": "طباعة وتصوير",
+      "category": "print",
+      "price": "من ٢ ج للورقة",
+      "description": "أبيض وأسود وألوان، وتجليد",
+      "image": "",
+      "available": true
+    },
+    {
+      "name": "تغليف كتب وهدايا",
+      "category": "wrap",
+      "price": "من ١٥ ج",
+      "description": "تغليف نضيف وشيك",
+      "image": "",
+      "available": true
+    },
+    {
+      "name": "مذكرات المدرسين",
+      "category": "teachers",
+      "price": "بالكمية",
+      "description": "طباعة مذكرة المدرس باسمه",
+      "image": "",
+      "available": true
+    }
+  ]
+}
