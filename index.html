@@ -46,6 +46,8 @@ footer b{color:var(--ink)}
 .sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:14px;padding:12px;border-radius:11px}
 .sticky a.wa{background:#25d366;color:#08301a}
 .sticky a.call{background:var(--navy);color:#fff}
+/* leave room for the free-host badge so it never covers the sticky buttons */
+@media (max-width:560px){.sticky{padding-bottom:48px}body{padding-bottom:112px}}
 </style>
 </head>
 <body>
