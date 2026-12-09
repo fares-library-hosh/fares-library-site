@@ -5,9 +5,8 @@
     {
       "name": "شنطة مدرسية",
       "category": "tools",
-      "price": "من ٢٥٠ ج",
+      "price": "من ٢٥١ ج",
       "description": "مقاسات مختلفة وخامة تتحمل",
-      "image": "",
       "available": true
     },
     {
@@ -15,7 +14,6 @@
       "category": "tools",
       "price": "من ١٠ ج",
       "description": "كل مستلزمات المدرسة اليومية",
-      "image": "",
       "available": true
     },
     {
@@ -23,7 +21,6 @@
       "category": "books",
       "price": "حسب الصف",
       "description": "كتب خارجية ومذكرات لكل المراحل",
-      "image": "",
       "available": true
     },
     {
@@ -31,7 +28,6 @@
       "category": "print",
       "price": "من ٢ ج للورقة",
       "description": "أبيض وأسود وألوان، وتجليد",
-      "image": "",
       "available": true
     },
     {
@@ -39,7 +35,6 @@
       "category": "wrap",
       "price": "من ١٥ ج",
       "description": "تغليف نضيف وشيك",
-      "image": "",
       "available": true
     },
     {
@@ -47,7 +42,6 @@
       "category": "teachers",
       "price": "بالكمية",
       "description": "طباعة مذكرة المدرس باسمه",
-      "image": "",
       "available": true
     }
   ]
