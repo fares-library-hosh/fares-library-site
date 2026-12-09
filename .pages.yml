@@ -1,0 +1,36 @@
+media:
+  input: images
+  output: /images
+content:
+  - name: shop
+    label: المنتجات والإعدادات
+    type: file
+    path: products.json
+    format: json
+    fields:
+      - name: phone
+        label: رقم واتساب المكتبة (بصيغة دولية بدون + مثل 201012345678)
+        type: string
+      - name: hours
+        label: مواعيد العمل
+        type: string
+      - name: products
+        label: المنتجات
+        type: object
+        list: true
+        fields:
+          - { name: name, label: اسم المنتج, type: string }
+          - name: category
+            label: القسم
+            type: select
+            options:
+              values:
+                - { value: tools, label: أدوات مدرسية }
+                - { value: books, label: كتب ومذكرات }
+                - { value: print, label: طباعة وتصوير }
+                - { value: wrap, label: تغليف }
+                - { value: teachers, label: مذكرات المدرسين }
+          - { name: price, label: السعر (مثال: ٥٠ ج), type: string }
+          - { name: description, label: وصف قصير, type: string }
+          - { name: image, label: الصورة, type: image }
+          - { name: available, label: متاح, type: boolean, default: true }
