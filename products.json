@@ -1,47 +1,40 @@
 {
-  "phone": "201000000000",
-  "hours": "مفتوح كل يوم من ٩ صباحًا لـ ١٠ مساءً",
+  "phone": "201030566439",
+  "hours": "من ٩ الصبح لحد ١٠ بليل",
   "products": [
     {
-      "name": "شنطة مدرسية",
+      "name": "أدوات مدرسية",
       "category": "tools",
-      "price": "من ٢٥٠ ج",
-      "description": "مقاسات مختلفة وخامة تتحمل",
+      "price": "اسأل عن السعر",
+      "description": "شنط وكشاكيل وأقلام وكل مستلزمات المدرسة.",
       "available": true
     },
     {
-      "name": "كشاكيل وأقلام",
-      "category": "tools",
-      "price": "من ١٠ ج",
-      "description": "كل مستلزمات المدرسة اليومية",
-      "available": true
-    },
-    {
-      "name": "كتب ومذكرات الترم",
+      "name": "كتب ومذكرات",
       "category": "books",
-      "price": "حسب الصف",
-      "description": "كتب خارجية ومذكرات لكل المراحل",
+      "price": "اسأل عن السعر",
+      "description": "كتب خارجية ومذكرات للمراحل الدراسية.",
       "available": true
     },
     {
       "name": "طباعة وتصوير",
       "category": "print",
-      "price": "من ٢ ج للورقة",
-      "description": "أبيض وأسود وألوان، وتجليد",
+      "price": "اسأل عن السعر",
+      "description": "طباعة وتصوير أبيض وأسود وألوان.",
       "available": true
     },
     {
-      "name": "تغليف كتب وهدايا",
+      "name": "تغليف",
       "category": "wrap",
-      "price": "من ١٥ ج",
-      "description": "تغليف نضيف وشيك",
+      "price": "اسأل عن السعر",
+      "description": "تغليف كتب وهدايا.",
       "available": true
     },
     {
       "name": "مذكرات المدرسين",
       "category": "teachers",
-      "price": "بالكمية",
-      "description": "طباعة مذكرة المدرس باسمه",
+      "price": "اسأل عن السعر",
+      "description": "طباعة مذكرة المدرس باسمه.",
       "available": true
     }
   ]
